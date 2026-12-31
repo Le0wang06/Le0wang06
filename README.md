@@ -9,7 +9,7 @@
 **Systems Design Engineering** @ Waterloo
 
 - **SWE** @ StackAdapt
-- prev. **2x engineering intern** @ Shopify ([@leoatshop](https://github.com/leoatshop))
+- prev. **2x engineering intern** @ Shopify [@leoatshop](https://github.com/leoatshop)
 - Interested in **AI agent infrastructure**, **applied machine learning**, and **software security**
 - Something cool I'm building: **lap-by-lap Formula 1 win probability**
 

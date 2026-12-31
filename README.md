@@ -6,6 +6,11 @@
   </picture>
 </h1>
 
-Systems Design Engineering @ Waterloo · SWE @ StackAdapt · prev. 2x engineering intern @ Shopify
+**Systems Design Engineering** @ Waterloo
+
+- **SWE** @ StackAdapt
+- prev. **2x engineering intern** @ Shopify
+- Interested in **AI agent infrastructure**, **applied machine learning**, and **software security**
+- Something cool I'm building: **lap-by-lap Formula 1 win probability**
 
 ![Black-and-white cartoon characters gathered in a Western saloon](assets/cartoon-saloon.jpg)
